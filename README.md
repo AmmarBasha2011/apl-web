@@ -1,6 +1,6 @@
 # مكتبة web للغة APL
 
-كلمات عربية للغة APL تلف http, http.server, http.client, http.cookiejar, http.cookies, urllib, urllib.request, urllib.parse, urllib.error, urllib.response, urllib.robotparser, wsgiref, wsgiref.simple_server, wsgiref.util, wsgiref.headers, wsgiref.validate, wsgiref.handlers, email, email.message, email.parser, email.policy, email.generator, email.header, email.headerregistry, email.utils, email.iterators, email.contentmanager, email.mime, email.mime.text, email.mime.multipart, email.mime.base, email.mime.application, email.mime.audio, email.mime.image, email.mime.message, email.mime.nonmultipart, html, html.parser, html.entities, email.errors, email.charset, webbrowser, mailbox.
+كلمات عربية للغة APL تلف http, urllib, wsgiref, email, html, webbrowser, mailbox.
 
 ## التثبيت
 
@@ -16,7 +16,7 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها http، http.server، http.client، http.cookiejar، http.cookies، urllib، urllib.request، urllib.parse، urllib.error، urllib.response، urllib.robotparser، wsgiref، wsgiref.simple_server، wsgiref.util، wsgiref.headers، wsgiref.validate، wsgiref.handlers، email، email.message، email.parser، email.policy، email.generator، email.header، email.headerregistry، email.utils، email.iterators، email.contentmanager، email.mime، email.mime.text، email.mime.multipart، email.mime.base، email.mime.application، email.mime.audio، email.mime.image، email.mime.message، email.mime.nonmultipart، html، html.parser، html.entities، email.errors، email.charset، webbrowser، mailbox، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها http، urllib، wsgiref، email، html، webbrowser، mailbox، فلازم تكون متسطبة:
 
 ```
 pip install http http.server http.client http.cookiejar http.cookies urllib urllib.request urllib.parse urllib.error urllib.response urllib.robotparser wsgiref wsgiref.simple_server wsgiref.util wsgiref.headers wsgiref.validate wsgiref.handlers email email.message email.parser email.policy email.generator email.header email.headerregistry email.utils email.iterators email.contentmanager email.mime email.mime.text email.mime.multipart email.mime.base email.mime.application email.mime.audio email.mime.image email.mime.message email.mime.nonmultipart html html.parser html.entities email.errors email.charset webbrowser mailbox
@@ -2506,4 +2506,4 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي http، http.server، http.client، http.cookiejar، http.cookies، urllib، urllib.request، urllib.parse، urllib.error، urllib.response، urllib.robotparser، wsgiref، wsgiref.simple_server، wsgiref.util، wsgiref.headers، wsgiref.validate، wsgiref.handlers، email، email.message، email.parser، email.policy، email.generator، email.header، email.headerregistry، email.utils، email.iterators، email.contentmanager، email.mime، email.mime.text، email.mime.multipart، email.mime.base، email.mime.application، email.mime.audio، email.mime.image، email.mime.message، email.mime.nonmultipart، html، html.parser، html.entities، email.errors، email.charset، webbrowser، mailbox، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي http، urllib، wsgiref، email، html، webbrowser، mailbox، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
