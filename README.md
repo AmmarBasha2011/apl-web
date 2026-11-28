@@ -28,7 +28,7 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 |---|---|---|
 | `CGI_XMLRPC_اطلب_معالج` | `xmlrpc.server.CGIXMLRPCRequestHandler` | دالة |
 | `CGI_معالج` | `wsgiref.handlers.CGIHandler` | دالة |
-| `ELINKS` | `webbrowser.Elinks` | دالة |
+| `رمز_ELINKS` | `webbrowser.Elinks` | دالة |
 | `EXPAT_محلل` | `xmlrpc.client.ExpatParser` | دالة |
 | `FTP_معالج` | `urllib.request.FTPHandler` | دالة |
 | `GZIP_رمّز` | `xmlrpc.client.gzip_encode` | دالة |
@@ -47,14 +47,14 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `IIS_CGI_معالج` | `wsgiref.handlers.IISCGIHandler` | دالة |
 | `LWP_ملف_تعريف_برطمان` | `http.cookiejar.LWPCookieJar` | دالة |
 | `LWP_ملف_تعريف_نص` | `http.cookiejar.lwp_cookie_str` | دالة |
-| `MH` | `mailbox.MH` | دالة |
+| `رمز_MH` | `mailbox.MH` | دالة |
 | `MH_رسالة` | `mailbox.MHMessage` | دالة |
 | `MIME_إصدار_رأس` | `email.headerregistry.MIMEVersionHeader` | دالة |
 | `MIME_جزء` | `email.message.MIMEPart` | دالة |
 | `MIME_رسالة` | `email.mime.message.MIMEMessage` | دالة |
 | `MIME_صوت` | `email.mime.audio.MIMEAudio` | دالة |
 | `MIME_صورة` | `email.mime.image.MIMEImage` | دالة |
-| `MMDF` | `mailbox.MMDF` | دالة |
+| `رمز_MMDF` | `mailbox.MMDF` | دالة |
 | `MMDF_رسالة` | `mailbox.MMDFMessage` | دالة |
 | `URL_خطأ` | `urllib.error.URLError` | دالة |
 | `WSGIREF_تحقق_إدخال` | `wsgiref.validate.check_input` | دالة |
@@ -1051,7 +1051,7 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `WSGI_اطلب_معالج_عنوان_نص` | `address_string` | دالة/خاصية |
 | `WSGI_خادم_جهّز_بيئة` | `setup_environ` | دالة/خاصية |
 | `WSGI_خادم_خادم_اربط` | `server_bind` | دالة/خاصية |
-| `XML` | `xml` | دالة/خاصية |
+| `رمز_XML` | `xml` | دالة/خاصية |
 | `XMLRPC_توثيق_مولّد_عيّن_خادم_اسم` | `set_server_name` | دالة/خاصية |
 | `XMLRPC_توثيق_مولّد_عيّن_خادم_توثيق` | `set_server_documentation` | دالة/خاصية |
 | `XMLRPC_توثيق_مولّد_عيّن_خادم_عنوان` | `set_server_title` | دالة/خاصية |
@@ -2074,7 +2074,7 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `CGI_معالج_منشأ_خادم` | `origin_server` | خاصية |
 | `CGI_معالج_نتيجة` | `result` | خاصية |
 | `CGI_معالج_نظام_تشغيل_بيئة` | `os_environ` | خاصية |
-| `CTE` | `cte` | خاصية |
+| `رمز_CTE` | `cte` | خاصية |
 | `ELINKS_إعادة_توجيه_إخراج_قياسي` | `redirect_stdout` | خاصية |
 | `ELINKS_ارفع_خيارات` | `raise_opts` | خاصية |
 | `ELINKS_بعيد_إجراء` | `remote_action` | خاصية |
@@ -2138,7 +2138,7 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `MIME_إصدار_رأس_إصدار` | `version` | خاصية |
 | `MIME_إصدار_رأس_رئيسي` | `major` | خاصية |
 | `RCDATA_محتوى_عناصر` | `RCDATA_CONTENT_ELEMENTS` | خاصية |
-| `UTF8` | `utf8` | خاصية |
+| `رمز_UTF8` | `utf8` | خاصية |
 | `WSGI_اطلب_معالج_استجابات` | `responses` | خاصية |
 | `WSGI_اطلب_معالج_اسم_الشهر` | `monthname` | خاصية |
 | `WSGI_اطلب_معالج_اسم_يوم_الأسبوع` | `weekdayname` | خاصية |

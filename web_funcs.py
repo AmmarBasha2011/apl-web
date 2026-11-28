@@ -69,7 +69,7 @@ WEB_FUNCS = {
     # === wsgiref ===
     "CGI_معالج": "wsgiref.handlers.CGIHandler",
     # === webbrowser ===
-    "ELINKS": "webbrowser.Elinks",
+    "رمز_ELINKS": "webbrowser.Elinks",
     # === xmlrpc ===
     "EXPAT_محلل": "xmlrpc.client.ExpatParser",
     # === urllib ===
@@ -102,7 +102,7 @@ WEB_FUNCS = {
     "LWP_ملف_تعريف_برطمان": "http.cookiejar.LWPCookieJar",
     "LWP_ملف_تعريف_نص": "http.cookiejar.lwp_cookie_str",
     # === mailbox ===
-    "MH": "mailbox.MH",
+    "رمز_MH": "mailbox.MH",
     "MH_رسالة": "mailbox.MHMessage",
     # === email ===
     "MIME_إصدار_رأس": "email.headerregistry.MIMEVersionHeader",
@@ -111,7 +111,7 @@ WEB_FUNCS = {
     "MIME_صوت": "email.mime.audio.MIMEAudio",
     "MIME_صورة": "email.mime.image.MIMEImage",
     # === mailbox ===
-    "MMDF": "mailbox.MMDF",
+    "رمز_MMDF": "mailbox.MMDF",
     "MMDF_رسالة": "mailbox.MMDFMessage",
     # === urllib ===
     "URL_خطأ": "urllib.error.URLError",
@@ -1350,7 +1350,7 @@ WEB_METHODS = {
     "WSGI_خادم_جهّز_بيئة": "setup_environ",
     "WSGI_خادم_خادم_اربط": "server_bind",
     # === xmlrpc ===
-    "XML": "xml",
+    "رمز_XML": "xml",
     "XMLRPC_توثيق_مولّد_عيّن_خادم_اسم": "set_server_name",
     "XMLRPC_توثيق_مولّد_عيّن_خادم_توثيق": "set_server_documentation",
     "XMLRPC_توثيق_مولّد_عيّن_خادم_عنوان": "set_server_title",
@@ -2534,7 +2534,7 @@ WEB_PROPS = {
     "CGI_معالج_نتيجة": "result",
     "CGI_معالج_نظام_تشغيل_بيئة": "os_environ",
     # === email ===
-    "CTE": "cte",
+    "رمز_CTE": "cte",
     # === webbrowser ===
     "ELINKS_إعادة_توجيه_إخراج_قياسي": "redirect_stdout",
     "ELINKS_ارفع_خيارات": "raise_opts",
@@ -2611,7 +2611,7 @@ WEB_PROPS = {
     # === html ===
     "RCDATA_محتوى_عناصر": "RCDATA_CONTENT_ELEMENTS",
     # === email ===
-    "UTF8": "utf8",
+    "رمز_UTF8": "utf8",
     # === wsgiref ===
     "WSGI_اطلب_معالج_استجابات": "responses",
     "WSGI_اطلب_معالج_اسم_الشهر": "monthname",
@@ -3035,11 +3035,11 @@ WEB_PROPS = {
 WEB_CONSTS = {
     # ثوابت تُكتب عارية
     # === email ===
-    "CRLF": "email.utils.CRLF",
+    "رمز_CRLF": "email.utils.CRLF",
     # === html ===
     "HTML5_كيانات": "html.parser.html5_entities",
     # === email ===
-    "HTTP": "email.policy.HTTP",
+    "رمز_HTTP": "email.policy.HTTP",
     # === http ===
     "HTTPS_منفذ": "http.client.HTTPS_PORT",
     "HTTP_إصدار_لا_مدعوم": "http.client.HTTP_VERSION_NOT_SUPPORTED",
@@ -3081,16 +3081,16 @@ WEB_CONSTS = {
     "HTTP_ملف_تعريف_برطمان_تصحيح": "http.cookiejar.debug",
     "HTTP_منفذ": "http.client.HTTP_PORT",
     # === email ===
-    "NL": "email.generator.NL",
-    "QP": "email.charset.QP",
+    "رمز_NL": "email.generator.NL",
+    "رمز_QP": "email.charset.QP",
     "RFC_2047_كروم_طول": "email.charset.RFC2047_CHROME_LEN",
-    "SMTP": "email.policy.SMTP",
-    "SMTP_UTF8_8": "email.policy.SMTPUTF8",
-    "USASCII": "email.header.USASCII",
+    "رمز_SMTP": "email.policy.SMTP",
+    "رمز_SMTP_UTF8_8": "email.policy.SMTPUTF8",
+    "رمز_USASCII": "email.header.USASCII",
     # === http ===
     "UTC_مناطق": "http.cookiejar.UTC_ZONES",
     # === email ===
-    "UTF_8": "email.header.UTF8",
+    "رمز_UTF_8": "email.header.UTF8",
     # === xmlrpc ===
     "أدنى_صحيح": "xmlrpc.client.MININT",
     # === email ===
