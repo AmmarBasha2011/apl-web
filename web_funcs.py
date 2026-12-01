@@ -3081,7 +3081,6 @@ WEB_CONSTS = {
     "HTTP_ملف_تعريف_برطمان_تصحيح": "http.cookiejar.debug",
     "HTTP_منفذ": "http.client.HTTP_PORT",
     # === email ===
-    "رمز_NL": "email.generator.NL",
     "رمز_QP": "email.charset.QP",
     "RFC_2047_كروم_طول": "email.charset.RFC2047_CHROME_LEN",
     "رمز_SMTP": "email.policy.SMTP",
