@@ -134,7 +134,6 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `اقرأ_MIME_أنواع` | `mimetypes.read_mime_types` | دالة |
 | `اقرأ_بيئة` | `wsgiref.handlers.read_environ` | دالة |
 | `اكتب_غلاف` | `wsgiref.validate.WriteWrapper` | دالة |
-| `الملف_تخمين_ملف_نوع` | `mimetypes.guess_file_type` | دالة |
 | `الوقت_المحلي` | `email.utils.localtime` | دالة |
 | `امسح_ذاكرة_مؤقتة` | `urllib.parse.clear_cache` | دالة |
 | `اهرب_من_HTML` | `html.escape` | دالة |

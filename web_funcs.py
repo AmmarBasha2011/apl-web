@@ -250,7 +250,6 @@ WEB_FUNCS = {
     "اقرأ_بيئة": "wsgiref.handlers.read_environ",
     "اكتب_غلاف": "wsgiref.validate.WriteWrapper",
     # === mimetypes ===
-    "الملف_تخمين_ملف_نوع": "mimetypes.guess_file_type",
     # === email ===
     "الوقت_المحلي": "email.utils.localtime",
     # === urllib ===
