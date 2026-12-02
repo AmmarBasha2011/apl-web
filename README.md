@@ -34,7 +34,6 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `GZIP_رمّز` | `xmlrpc.client.gzip_encode` | دالة |
 | `GZIP_مفكوك_استجابة` | `xmlrpc.client.GzipDecodedResponse` | دالة |
 | `HTTPS_اتصال` | `http.client.HTTPSConnection` | دالة |
-| `HTTPS_خادم` | `http.server.HTTPSServer` | دالة |
 | `HTTPS_معالج` | `urllib.request.HTTPSHandler` | دالة |
 | `HTTP_استجابة` | `http.client.HTTPResponse` | دالة |
 | `HTTP_حالة` | `http.HTTPStatus` | دالة |
@@ -87,10 +86,8 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `أنواع_MIME` | `mimetypes.MimeTypes` | دالة |
 | `أوبرا` | `webbrowser.Opera` | دالة |
 | `أول_رأس_سطر_هو_متابعة_خلل` | `email.errors.FirstHeaderLineIsContinuationDefect` | دالة |
-| `إبيفاني` | `webbrowser.Epiphany` | دالة |
 | `إدخال_غلاف` | `wsgiref.validate.InputWrapper` | دالة |
 | `إزاحة_من_منطقة_زمنية_نص` | `http.cookiejar.offset_from_tz_string` | دالة |
-| `إيدج` | `webbrowser.Edge` | دالة |
 | `ابدأ_تهيئة` | `mimetypes.init` | دالة |
 | `ابدأ_حدّ_لا_موجود_خلل` | `email.errors.StartBoundaryNotFoundDefect` | دالة |
 | `ابنِ_فاتح` | `urllib.request.build_opener` | دالة |
@@ -169,14 +166,12 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `تحقق_استثناء_معلومات` | `wsgiref.validate.check_exc_info` | دالة |
 | `تحقق_بيئة` | `wsgiref.validate.check_environ` | دالة |
 | `تحقق_حالة` | `wsgiref.validate.check_status` | دالة |
-| `تحقق_رأس_اسم` | `email.policy.validate_header_name` | دالة |
 | `تحقق_رؤوس` | `wsgiref.validate.check_headers` | دالة |
 | `تحقق_محتوى_نوع` | `wsgiref.validate.check_content_type` | دالة |
 | `تحقق_مكرّر` | `wsgiref.validate.check_iterator` | دالة |
 | `تحقق_نص_نوع` | `wsgiref.validate.check_string_type` | دالة |
 | `تخمين_امتداد_الملف` | `mimetypes.guess_extension` | دالة |
 | `تخمين_مخطط` | `wsgiref.util.guess_scheme` | دالة |
-| `ترابط_HTTPS_خادم` | `http.server.ThreadingHTTPSServer` | دالة |
 | `ترابط_HTTP_خادم` | `http.server.ThreadingHTTPServer` | دالة |
 | `تطبيق_URI` | `wsgiref.util.application_uri` | دالة |
 | `تطبيق_توضيحي` | `wsgiref.simple_server.demo_app` | دالة |
@@ -197,7 +192,6 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `حلل_العنوان` | `urllib.parse.urlparse` | دالة |
 | `حلل_تاريخاً` | `email.utils.parsedate` | دالة |
 | `حلل_رؤوس` | `http.client.parse_headers` | دالة |
-| `حلل_معطيات` | `webbrowser.parse_args` | دالة |
 | `حلل_مفتاح_قيمة_قائمة` | `urllib.request.parse_keqv_list` | دالة |
 | `حلل_نتيجة` | `urllib.parse.ParseResult` | دالة |
 | `حلل_نتيجة_بايتات` | `urllib.parse.ParseResultBytes` | دالة |
@@ -298,7 +292,6 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `محتوى_نوع_رأس` | `email.headerregistry.ContentTypeHeader` | دالة |
 | `محلل_HTML` | `html.parser.HTMLParser` | دالة |
 | `محلل_ملف_الروبوتات` | `urllib.robotparser.RobotFileParser` | دالة |
-| `مراجع_رأس` | `email.headerregistry.ReferencesHeader` | دالة |
 | `مسار_إلى_عنوان` | `urllib.request.pathname2url` | دالة |
 | `مستخدم_نطاق_طابق` | `http.cookiejar.user_domain_match` | دالة |
 | `مشوّه_رأس_خلل` | `email.errors.MalformedHeaderDefect` | دالة |
@@ -334,7 +327,6 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `هو_HDN` | `http.cookiejar.is_HDN` | دالة |
 | `هو_ثالث_طرف` | `http.cookiejar.is_third_party` | دالة |
 | `هو_قفزة_بواسطة_قفزة` | `wsgiref.util.is_hop_by_hop` | دالة |
-| `وحّد` | `urllib.robotparser.normalize` | دالة |
 | `وحّد_العنوان` | `urllib.parse.urlunsplit` | دالة |
 | `وسيط_أساسي_تصديق_معالج` | `urllib.request.ProxyBasicAuthHandler` | دالة |
 | `وسيط_تجاوز` | `urllib.request.proxy_bypass` | دالة |

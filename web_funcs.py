@@ -79,7 +79,6 @@ WEB_FUNCS = {
     "GZIP_مفكوك_استجابة": "xmlrpc.client.GzipDecodedResponse",
     # === http ===
     "HTTPS_اتصال": "http.client.HTTPSConnection",
-    "HTTPS_خادم": "http.server.HTTPSServer",
     # === urllib ===
     "HTTPS_معالج": "urllib.request.HTTPSHandler",
     # === http ===
@@ -168,13 +167,11 @@ WEB_FUNCS = {
     # === email ===
     "أول_رأس_سطر_هو_متابعة_خلل": "email.errors.FirstHeaderLineIsContinuationDefect",
     # === webbrowser ===
-    "إبيفاني": "webbrowser.Epiphany",
     # === wsgiref ===
     "إدخال_غلاف": "wsgiref.validate.InputWrapper",
     # === http ===
     "إزاحة_من_منطقة_زمنية_نص": "http.cookiejar.offset_from_tz_string",
     # === webbrowser ===
-    "إيدج": "webbrowser.Edge",
     # === mimetypes ===
     "ابدأ_تهيئة": "mimetypes.init",
     # === email ===
@@ -309,7 +306,6 @@ WEB_FUNCS = {
     "تحقق_بيئة": "wsgiref.validate.check_environ",
     "تحقق_حالة": "wsgiref.validate.check_status",
     # === email ===
-    "تحقق_رأس_اسم": "email.policy.validate_header_name",
     # === wsgiref ===
     "تحقق_رؤوس": "wsgiref.validate.check_headers",
     "تحقق_محتوى_نوع": "wsgiref.validate.check_content_type",
@@ -321,7 +317,6 @@ WEB_FUNCS = {
     "تخمين_مخطط": "wsgiref.util.guess_scheme",
     # === mimetypes ===
     # === http ===
-    "ترابط_HTTPS_خادم": "http.server.ThreadingHTTPSServer",
     "ترابط_HTTP_خادم": "http.server.ThreadingHTTPServer",
     # === wsgiref ===
     "تطبيق_URI": "wsgiref.util.application_uri",
@@ -358,7 +353,6 @@ WEB_FUNCS = {
     "حلل_رؤوس": "http.client.parse_headers",
     # === email ===
     # === webbrowser ===
-    "حلل_معطيات": "webbrowser.parse_args",
     # === urllib ===
     "حلل_مفتاح_قيمة_قائمة": "urllib.request.parse_keqv_list",
     "حلل_نتيجة": "urllib.parse.ParseResult",
@@ -530,7 +524,6 @@ WEB_FUNCS = {
     # === urllib ===
     "محلل_ملف_الروبوتات": "urllib.robotparser.RobotFileParser",
     # === email ===
-    "مراجع_رأس": "email.headerregistry.ReferencesHeader",
     # === urllib ===
     "مسار_إلى_عنوان": "urllib.request.pathname2url",
     # === http ===
@@ -599,7 +592,6 @@ WEB_FUNCS = {
     # === wsgiref ===
     "هو_قفزة_بواسطة_قفزة": "wsgiref.util.is_hop_by_hop",
     # === urllib ===
-    "وحّد": "urllib.robotparser.normalize",
     "وحّد_العنوان": "urllib.parse.urlunsplit",
     "وسيط_أساسي_تصديق_معالج": "urllib.request.ProxyBasicAuthHandler",
     "وسيط_تجاوز": "urllib.request.proxy_bypass",
@@ -3037,13 +3029,11 @@ WEB_CONSTS = {
     # === email ===
     "رمز_CRLF": "email.utils.CRLF",
     # === html ===
-    "HTML5_كيانات": "html.parser.html5_entities",
     # === email ===
     "رمز_HTTP": "email.policy.HTTP",
     # === http ===
     "HTTPS_منفذ": "http.client.HTTPS_PORT",
     "HTTP_إصدار_لا_مدعوم": "http.client.HTTP_VERSION_NOT_SUPPORTED",
-    "HTTP_حالة_URI_أكثر_من_طويل": "http.HTTPStatus.URI_TOO_LONG",
     "HTTP_حالة_أنا_مستخدم": "http.HTTPStatus.IM_USED",
     "HTTP_حالة_أُنشئ": "http.HTTPStatus.CREATED",
     "HTTP_حالة_إبريق_شاي": "http.HTTPStatus.IM_A_TEAPOT",
@@ -3058,15 +3048,12 @@ WEB_CONSTS = {
     "HTTP_حالة_شرط_مسبق_مطلوب": "http.HTTPStatus.PRECONDITION_REQUIRED",
     "HTTP_حالة_صفّر_محتوى": "http.HTTPStatus.RESET_CONTENT",
     "HTTP_حالة_طلب_سيئ": "http.HTTPStatus.BAD_REQUEST",
-    "HTTP_حالة_غير_قابل_للمعالجة_محتوى": "http.HTTPStatus.UNPROCESSABLE_CONTENT",
     "HTTP_حالة_غير_كافي_تخزين": "http.HTTPStatus.INSUFFICIENT_STORAGE",
     "HTTP_حالة_غير_موثوق_معلومات": "http.HTTPStatus.NON_AUTHORITATIVE_INFORMATION",
     "HTTP_حالة_غير_موجود": "http.HTTPStatus.NOT_FOUND",
     "HTTP_حالة_لا_ممتد": "http.HTTPStatus.NOT_EXTENDED",
     "HTTP_حالة_متعدد_حالة": "http.HTTPStatus.MULTI_STATUS",
     "HTTP_حالة_متغير_أيضاً_يتفاوض": "http.HTTPStatus.VARIANT_ALSO_NEGOTIATES",
-    "HTTP_حالة_محتوى_أكثر_من_كبير": "http.HTTPStatus.CONTENT_TOO_LARGE",
-    "HTTP_حالة_مدى_لا_قابل_للتحقق": "http.HTTPStatus.RANGE_NOT_SATISFIABLE",
     "HTTP_حالة_مقبول": "http.HTTPStatus.ACCEPTED",
     "HTTP_حالة_موجود": "http.HTTPStatus.FOUND",
     "HTTP_حالة_ناجح": "http.HTTPStatus.OK",
@@ -3197,7 +3184,6 @@ WEB_CONSTS = {
     "غير_صالح_ترميز_حرف": "xmlrpc.client.INVALID_ENCODING_CHAR",
     "غير_صالح_دالة_معاملات": "xmlrpc.client.INVALID_METHOD_PARAMS",
     # === http ===
-    "غير_قابل_للمعالجة_محتوى": "http.client.UNPROCESSABLE_CONTENT",
     "غير_كافي_تخزين": "http.client.INSUFFICIENT_STORAGE",
     "غير_متاح_لأجل_قانوني_أسباب": "http.client.UNAVAILABLE_FOR_LEGAL_REASONS",
     # === xmlrpc ===
@@ -3235,11 +3221,9 @@ WEB_CONSTS = {
     "مجموعات_محارف": "email.charset.CHARSETS",
     "مجهول_8_بت": "email.charset.UNKNOWN8BIT",
     # === http ===
-    "محتوى_أكثر_من_كبير": "http.client.CONTENT_TOO_LARGE",
     # === urllib ===
     "مخطط_أحرف": "urllib.parse.scheme_chars",
     # === http ===
-    "مدى_لا_قابل_للتحقق": "http.client.RANGE_NOT_SATISFIABLE",
     # === email ===
     "مرمّز_خريطة": "email.charset.CODEC_MAP",
     "مسافة_8": "email.header.SPACE8",
