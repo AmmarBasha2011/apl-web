@@ -602,6 +602,11 @@ WEB_FUNCS = {
     # === email ===
     # === webbrowser ===
     "يونكس_متصفح": "webbrowser.UnixBrowser",
+    "HTTP_اتصال": "http.client.HTTPConnection",
+    "اطلب_عنوان": "urllib.request.urlopen",
+    "بريد_رسالة": "email.message.EmailMessage",
+    "حلل_عنوان": "urllib.parse.urlparse",
+    "صندوق_بريد": "mailbox.Maildir",
 }
 
 
@@ -3315,7 +3320,7 @@ WEB_HELP = [
     "اطلب_عنوان(عنوان)               - فتح عنوان (urllib.request)",
     "حلل_عنوان(عنوان) / افصل_العنوان  - تحليل العناوين (urllib.parse)",
     "بريد_رسالة() / رسالة_من_نص       - بناء رسائل البريد",
-    "أرسل_بريداً(رسالة, من, إلى)      - إرسال عبر SMTP",
+
     "صندوق_بريد(مسار)                 - صناديق البريد (mbox/Maildir)",
     "متصفح_ويب.افتح(عنوان)            - فتح المتصفح",
     "HTTP_حالة.OK / HTTP_حالة.غير_موجود - ثوابت حالات HTTP",

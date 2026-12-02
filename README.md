@@ -2487,6 +2487,11 @@ pip install http http.server http.client http.cookiejar http.cookies urllib urll
 | `يونكس_متصفح_بعيد_معطيات` | `remote_args` | خاصية |
 | `يونكس_متصفح_خلفية` | `background` | خاصية |
 | `يونكس_متصفح_معطيات` | `args` | خاصية |
+| `HTTP_اتصال` | `http.client.HTTPConnection` | دالة |
+| `اطلب_عنوان` | `urllib.request.urlopen` | دالة |
+| `بريد_رسالة` | `email.message.EmailMessage` | دالة |
+| `حلل_عنوان` | `urllib.parse.urlparse` | دالة |
+| `صندوق_بريد` | `mailbox.Maildir` | دالة |
 
 ## الملفات
 
